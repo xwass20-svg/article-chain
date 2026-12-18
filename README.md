@@ -60,18 +60,4 @@ python article.py "Тема статьи" --out-dir outputs
 
 В папке уже есть результат такого запуска: `article_как_устроены_цепочки_запросов_в_langchain.md`.
 
-## Публикация на GitHub
 
-Создайте пустой репозиторий на GitHub, без README, затем из этой папки:
-
-```powershell
-git init
-git add .
-git status
-git commit -m "Add LangChain article generation chain"
-git branch -M main
-git remote add origin https://github.com/<пользователь>/<репозиторий>.git
-git push -u origin main
-```
-
-Перед `git commit` проверьте `git status`: в списке не должно быть `.env`. В коммит входят `article.py`, `README.md`, `requirements.txt`, `.env.example`, `.gitignore` и, если нужно, готовые статьи `article_*.md`.
